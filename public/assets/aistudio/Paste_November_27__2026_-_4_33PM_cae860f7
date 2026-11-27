@@ -1,0 +1,862 @@
+# THE GARDENING DUO — PREMIUM WEBSITE REDESIGN
+
+Act as a senior web designer, brand identity specialist, horticultural industry marketing strategist, conversion-focused UX designer and expert frontend developer.
+
+Redesign the existing website for The Gardening Duo into a premium, welcoming, professional gardening and horticultural website that communicates the founders' expertise, organises services clearly, showcases genuine garden projects and encourages customers to enquire.
+
+**Official website:** https://www.thegardeningduo.com/
+
+**Facebook:** https://www.facebook.com/thegardeningduo
+
+**Instagram:** https://www.instagram.com/the_gardeningduo/
+
+**Business:** The Gardening Duo Ltd  
+**Founders:** Matt Stevens and Simon Goodship  
+**Location:** Worthing, West Sussex, England  
+**Address:** Stone Lane, Worthing, West Sussex, BN13 2BD  
+**Matt's phone:** 07725 018118  
+**Simon's phone:** 07850 446995  
+**Email:** thegardeningduo01@gmail.com
+
+Build ONE complete, long-scrolling homepage. Do not create separate pages or additional routes.
+
+The finished website should feel like a professionally designed horticultural business with genuine expertise, personality and a strong visual portfolio.
+
+---
+
+# 1. FIRST STEP — ANALYSE THE EXISTING BRAND
+
+Before designing anything, inspect the existing website:
+
+https://www.thegardeningduo.com/
+
+Inspect:
+- Existing logo.
+- Homepage.
+- Services page.
+- About page.
+- Existing project photographs.
+- Typography.
+- Navigation.
+- Buttons.
+- Backgrounds.
+- Image treatments.
+- Existing brand colours.
+
+### Extract the actual brand palette
+
+Identify:
+- Primary brand colour.
+- Secondary brand colour.
+- Accent colour.
+- Background colour.
+- Heading colour.
+- Body-text colour.
+
+Extract the exact HEX values wherever reliably possible from the live website, logo or available brand assets.
+
+Preserve the existing visual identity.
+
+**Mandatory colour rules:**
+- Do not invent HEX values and label them as official.
+- If exact values cannot be verified, clearly state that limitation.
+- Distinguish confirmed brand colours from proposed supporting colours.
+- Do not automatically apply a generic green gardening palette.
+- Use the confirmed palette consistently across the entire homepage.
+
+Select a sophisticated font pairing that complements the existing identity. Use a distinctive display font for large headings and a highly readable sans-serif for body text.
+
+---
+
+# 2. BUSINESS POSITIONING
+
+The Gardening Duo is a professional gardening business run by two founders, Matt and Simon.
+
+The business describes itself as a qualified and insured gardening team that helps customers maintain, improve and create personalised outdoor spaces.
+
+Its approach combines:
+- Horticultural knowledge.
+- Practical gardening experience.
+- Creative garden ideas.
+- Personal communication.
+- Consideration for the customer's garden and requirements.
+
+The founders have undertaken horticultural training through the Royal Horticultural Society and City & Guilds.
+
+Matt has a background in care work and describes how gardens and green spaces can support people's wellbeing. He particularly enjoys helping customers develop garden ideas and bring their vision to life.
+
+Simon has a background in insurance investigation and developed his horticultural knowledge through City & Guilds training and a Diploma in Garden Design.
+
+### Recommended positioning
+
+**"Thoughtful Garden Care. Personalised Outdoor Spaces."**
+
+The website should communicate that customers are working with two knowledgeable people who understand plants, garden maintenance and the process of improving outdoor spaces.
+
+Avoid presenting The Gardening Duo as a large landscaping contractor.
+
+The brand should feel:
+- Personal.
+- Knowledgeable.
+- Approachable.
+- Professional.
+- Creative.
+- Environmentally considerate.
+
+Primary audience:
+- Homeowners.
+- Property owners.
+- People who need regular garden maintenance.
+- Customers with overgrown or neglected gardens.
+- People who want a personalised garden design.
+- Customers who want to improve their lawns and planting.
+
+---
+
+# 3. DESIGN DIRECTION
+
+Create a premium, nature-inspired website with a distinctive editorial design.
+
+The website should combine the warmth of a personal gardening business with the visual quality of a professional garden design studio.
+
+### Visual direction
+
+Use:
+- Large authentic garden photography.
+- Beautiful planting details.
+- Natural textures.
+- Editorial typography.
+- Refined spacing.
+- Organic image compositions.
+- Clean layouts.
+- Strong visual hierarchy.
+- Subtle botanical-inspired details.
+- Elegant section transitions.
+- Clear service navigation.
+
+Use a sophisticated mixture of:
+- Light editorial backgrounds.
+- Strong photographic sections.
+- Large typography.
+- Asymmetric image layouts.
+- Refined content blocks.
+- Carefully selected visual accents.
+
+Avoid:
+- Generic garden website templates.
+- Excessive green gradients.
+- Repetitive rounded service cards.
+- Generic stock photography.
+- Random leaf illustrations.
+- Excessive decorative icons.
+- Unnecessary animations.
+- Crowded layouts.
+- Small, difficult-to-read typography.
+
+The result must look specifically designed for The Gardening Duo.
+
+---
+
+# 4. HOMEPAGE STRUCTURE
+
+## SECTION 01 — HERO: STRONGER BUSINESS MESSAGE
+
+Replace the generic existing homepage headline:
+
+"Quality Services for Your Dream Garden"
+
+with a more distinctive headline.
+
+Suggested headline:
+
+**"A Garden That Feels Like Yours."**
+
+Supporting text:
+
+"Thoughtful garden design, knowledgeable horticultural care and practical maintenance from two qualified gardening professionals in West Sussex."
+
+Primary CTA: **Discuss Your Garden**
+
+Secondary CTA: **Explore Our Services**
+
+### Hero visual
+
+Use a beautiful, genuine photograph from The Gardening Duo's existing website or social media.
+
+Prioritise:
+- A finished garden.
+- A thoughtfully planted garden border.
+- A well-maintained outdoor space.
+- An attractive lawn and planting combination.
+- A genuine garden transformation.
+
+The hero should communicate the emotional value of a garden while making the actual services clear.
+
+Include:
+- The Gardening Duo logo.
+- Clean navigation.
+- Clear contact CTA.
+- A refined mobile menu.
+- A subtle scroll indicator.
+
+Do not use an unrelated stock image as though it were a completed customer project.
+
+---
+
+## SECTION 02 — INTRODUCTION
+
+Headline:
+
+**"Two Gardeners. A Shared Passion for Growing Better Spaces."**
+
+Introduce Matt and Simon as the two founders behind The Gardening Duo.
+
+Explain that they combine horticultural training, practical knowledge and creative ideas to help customers care for and improve their gardens.
+
+Emphasise the personal nature of the business.
+
+Suggested copy:
+
+"At The Gardening Duo, we believe a garden should be a space you enjoy. From restoring an overgrown garden to developing a more personalised planting scheme, Matt and Simon bring horticultural knowledge, practical care and a shared passion for outdoor spaces to every project."
+
+Use a premium split layout:
+- One side with concise introductory copy.
+- Other side with genuine photography of the founders or their gardening work.
+
+Include a link to the team section.
+
+Do not invent years of experience, project totals or customer statistics.
+
+---
+
+## SECTION 03 — OUR SERVICES
+
+This is one of the most important redesign improvements.
+
+The existing services page contains several offerings, but the homepage needs to make them easier to understand.
+
+Create four clear customer pathways.
+
+### SERVICE 01 — GARDEN DESIGN & LANDSCAPE PLANNING
+
+Present the personalised garden design service.
+
+Include:
+- Bespoke garden ideas.
+- Garden layout improvements.
+- Plant and shrub selection.
+- Consideration of garden textures, shapes and colours.
+- Plant selection suited to local climate and soil conditions.
+
+Description:
+
+"Create an outdoor space that reflects your ideas, preferences and the way you want to enjoy your garden. Matt and Simon can help explore planting choices, textures, colours and practical improvements."
+
+CTA: **Discuss Your Garden Design**
+
+Use genuine photographs of garden layouts, planting combinations and completed spaces.
+
+Do not claim to provide professional architectural plans or technical drawings unless confirmed.
+
+### SERVICE 02 — GARDEN CLEARANCE & RESTORATION
+
+Present:
+- Overgrown garden clearance.
+- Removal of unwanted or misplaced plants.
+- Green waste removal.
+- Garden preparation.
+- Reuse and repurposing where practical.
+- Preparing spaces for future garden improvements.
+
+Description:
+
+"Make a neglected or overgrown garden feel manageable again. The Gardening Duo works with customers to clear unwanted growth and prepare outdoor spaces for their next stage."
+
+Highlight the business's existing reuse, repurpose and recycle approach.
+
+Explain that the business works with a local recycling company to process green waste and seeks suitable homes for plants where possible.
+
+CTA: **Arrange a Garden Clearance**
+
+### SERVICE 03 — LAWN CARE & IMPROVEMENT
+
+Present:
+- Lawn mowing.
+- Grass seeding.
+- Repairing dead lawn areas.
+- Lawn improvement.
+- Alternative lawn approaches.
+- Native wildflowers and different grasses where suitable.
+
+Description:
+
+"Whether your lawn needs regular care or a different approach, The Gardening Duo can help maintain existing grass and explore more varied planting options."
+
+Explain the possibility of incorporating native wildflowers and different grasses to add texture and colour.
+
+CTA: **Discuss Lawn Care**
+
+Do not promise a perfect lawn or guaranteed growth.
+
+### SERVICE 04 — GARDEN MAINTENANCE & HORTICULTURAL CARE
+
+Present:
+- General garden maintenance.
+- Pruning.
+- Weeding.
+- Flower-bed maintenance.
+- Shrub care.
+- Regular garden upkeep.
+
+Description:
+
+"Keep your outdoor space looking cared for throughout the year with practical garden maintenance, seasonal pruning and attention to planting beds."
+
+Explain pruning accurately:
+
+"Pruning involves removing selected dead, damaged or diseased growth to support plant health and encourage appropriate new growth."
+
+CTA: **Arrange Garden Maintenance**
+
+### SERVICE DESIGN
+
+Do not present all services as an identical card grid.
+
+Use:
+- A large featured garden-design section.
+- A visually different garden-clearance feature.
+- A lawn-care section with relevant photography.
+- A clean maintenance overview.
+
+Each service pathway should have:
+- Clear heading.
+- Concise customer-focused description.
+- Genuine relevant photograph.
+- Clear CTA.
+
+Customers should be able to identify their requirements quickly.
+
+---
+
+## SECTION 04 — THE FOUNDERS' QUALIFICATIONS
+
+This is a major opportunity to build credibility.
+
+The existing website mentions qualifications and training, but these details need to become a visible part of the homepage.
+
+Create a premium section titled:
+
+**"Knowledge That Goes Beyond Gardening."**
+
+Supporting copy:
+
+"Good garden care takes more than enthusiasm. Matt and Simon have invested in horticultural training to better understand plants, soil, garden management and the creation of outdoor spaces."
+
+### MATT — HORTICULTURAL TRAINING
+
+Present the following verified information:
+
+- Trained through the Royal Horticultural Society and City & Guilds.
+- Undertook horticultural training to develop practical knowledge of garden care and management.
+- Interested in garden design, seasonal garden management and helping customers develop their ideas.
+- Has a previous professional background in care work.
+
+### SIMON — HORTICULTURAL TRAINING & GARDEN DESIGN
+
+Present the following verified information:
+
+- Completed City & Guilds training in Horticulture.
+- Has a Diploma in Garden Design.
+- Developed knowledge of plants, soil and compost.
+- Enjoys working with customers to create personalised garden spaces.
+- Has a previous professional background in insurance investigation.
+
+### IMPORTANT ACCURACY RULE
+
+Do not imply that Matt and Simon hold identical qualifications.
+
+Do not invent:
+- Degree qualifications.
+- RHS membership.
+- Professional accreditations.
+- Specific qualification levels.
+- Certificates not identified on the existing website.
+- Additional horticultural licences.
+
+Use the exact qualification descriptions available from the existing website.
+
+If an exact certificate title or qualification level cannot be verified, use a broader accurate description rather than inventing a formal title.
+
+### VISUAL PRESENTATION
+
+Create two distinct founder profiles.
+
+Include:
+- Genuine photographs of Matt and Simon.
+- Their names.
+- Their respective training and qualifications.
+- Short personal introductions.
+- Distinct visual styling.
+
+Make this section a prominent trust-building feature, not a tiny paragraph hidden on the page.
+
+---
+
+## SECTION 05 — OUR PROJECTS
+
+The existing website includes photographs of completed work, but the homepage needs a more structured and convincing portfolio.
+
+Create a visually rich garden-project gallery.
+
+Use genuine photographs from:
+- The official website.
+- Existing project gallery.
+- Publicly available The Gardening Duo social media content where accessible and permitted.
+
+Prioritise:
+- Garden clearances.
+- Garden improvements.
+- Planting arrangements.
+- Lawn care.
+- Garden borders.
+- Upcycling and reuse projects.
+- Finished garden spaces.
+
+### Portfolio design
+
+Create an editorial-style image gallery with:
+- Large featured photographs.
+- Asymmetric image arrangements.
+- Wide landscape images.
+- Smaller detail images.
+- Clean project captions.
+- Subtle image hover effects.
+- Image lightbox functionality.
+
+Do not use a basic grid of identical thumbnails.
+
+### Project descriptions
+
+Where genuine project information exists, show:
+- Project name, if available.
+- Type of work.
+- Short description.
+- Relevant photographs.
+- What was improved or completed.
+
+The existing website includes an upcycling example involving an old household toilet. If the relevant photographs are available, present this as a creative reuse example, not as a conventional garden transformation.
+
+Do not invent:
+- Customer names.
+- Project addresses.
+- Project budgets.
+- Exact dimensions.
+- Plant varieties not confirmed.
+- Before-and-after claims without matching photographs.
+- Construction timelines.
+- Customer results.
+
+If detailed information is unavailable, use factual captions describing what the photographs actually show.
+
+---
+
+## SECTION 06 — OUR APPROACH TO GARDENING
+
+Create a distinctive section around the business's existing reuse, repurpose and recycle philosophy.
+
+Headline:
+
+**"A More Thoughtful Approach to Outdoor Spaces."**
+
+Explain the business's approach to:
+- Reusing suitable materials.
+- Repurposing existing garden items.
+- Recycling green waste.
+- Finding new homes for suitable unwanted plants where possible.
+- Considering the needs of the garden before recommending changes.
+
+Use authentic photographs of:
+- Garden clearance.
+- Planting.
+- Reused materials.
+- Green waste handling.
+- Existing garden features being incorporated into improved spaces.
+
+Do not make unsupported claims about carbon neutrality, environmental certifications or zero waste.
+
+The purpose is to communicate a practical and considerate approach, not to invent sustainability credentials.
+
+---
+
+## SECTION 07 — MEET MATT & SIMON
+
+Create a visually engaging founders' section that gives visitors a sense of the two people behind the business.
+
+Headline:
+
+**"Meet the Two Behind The Gardening Duo."**
+
+### MATT — GARDENER / DIRECTOR
+
+Use a genuine portrait of Matt.
+
+Introduce him as someone who has had a passion for gardening since childhood.
+
+Include his interest in:
+- Horticultural knowledge.
+- Garden design.
+- Seasonal garden care.
+- Helping customers bring their garden ideas to life.
+
+Mention his previous care-sector background and how working with gardens and green spaces helped him appreciate their value for people's wellbeing.
+
+### SIMON — GARDENER / DIRECTOR
+
+Use a genuine portrait of Simon.
+
+Explain his interest in gardening, creativity and developing personalised garden spaces.
+
+Include his previous insurance investigation background and his decision to develop his horticultural knowledge through formal training.
+
+### VISUAL DIRECTION
+
+Avoid generic employee profile cards.
+
+Use:
+- Large portraits.
+- Personal introductions.
+- Distinct layouts.
+- Genuine garden photographs.
+- Clear names and roles.
+
+Keep the tone personal, professional and authentic.
+
+Do not invent personal details or qualifications.
+
+---
+
+## SECTION 08 — WHY CHOOSE THE GARDENING DUO?
+
+Create a trust-building section using genuine business strengths.
+
+### 01 — TWO PERSONABLE FOUNDERS
+
+Customers deal with Matt and Simon, the people behind the business.
+
+### 02 — HORTICULTURAL KNOWLEDGE
+
+Both founders have invested in horticultural training through recognised learning organisations.
+
+### 03 — PERSONAL GARDEN APPROACH
+
+The team works with customers to develop spaces suited to their ideas and requirements.
+
+### 04 — MORE THAN BASIC MAINTENANCE
+
+Services include garden design, clearance, lawn care, pruning, weeding and ongoing maintenance.
+
+### 05 — CONSIDERED RESOURCE USE
+
+The business promotes reuse, repurposing and recycling where practical.
+
+Use strong typography, founder photographs and genuine project imagery.
+
+Avoid:
+- Fake customer satisfaction scores.
+- Invented project counts.
+- Unsupported guarantees.
+- Fake awards.
+- Unverified accreditations.
+- Generic claims such as "the number one gardening company".
+
+---
+
+## SECTION 09 — HOW TO GET STARTED
+
+Create a simple visual process that explains how a customer can work with The Gardening Duo.
+
+**STEP 01 — GET IN TOUCH**
+
+Contact Matt or Simon and explain what you need help with.
+
+**STEP 02 — DISCUSS YOUR GARDEN**
+
+Share your ideas, garden requirements and the type of work you have in mind.
+
+**STEP 03 — PLAN THE WORK**
+
+Discuss a suitable approach based on the garden and your requirements.
+
+**STEP 04 — ENJOY YOUR OUTDOOR SPACE**
+
+Move forward with the agreed garden work and enjoy the improvements.
+
+Use a clean timeline with subtle transitions.
+
+Do not invent fixed consultation times, guaranteed project durations or specific service packages.
+
+---
+
+## SECTION 10 — CUSTOMER REVIEWS
+
+Inspect the official website and public business profiles for genuine customer feedback.
+
+Only include testimonials that can be verified as belonging to The Gardening Duo Ltd in Worthing.
+
+If genuine reviews are available:
+- Use the original wording.
+- Attribute them accurately.
+- Display real reviewer names only where publicly available.
+- Do not change the meaning of the feedback.
+
+Do not create fake testimonials, fake star ratings or invented customer identities.
+
+If suitable reviews cannot be verified, omit the testimonial section and use genuine project photographs and founder credentials to build trust instead.
+
+---
+
+## SECTION 11 — CONTACT & GARDEN ENQUIRY
+
+Create a strong, welcoming contact section.
+
+Headline:
+
+**"Let's Make More of Your Garden."**
+
+Supporting copy:
+
+"Whether you need help bringing an overgrown garden back under control, want to improve your lawn or have ideas for a more personalised outdoor space, Matt and Simon would be happy to discuss your requirements."
+
+### Contact details
+
+Matt: 07725 018118
+
+Simon: 07850 446995
+
+Email: thegardeningduo01@gmail.com
+
+Location: Worthing, West Sussex, BN13 2BD, United Kingdom.
+
+### Structured enquiry form
+
+Create a clean, easy-to-complete form with:
+
+- Full name.
+- Email address.
+- Phone number.
+- Garden location or postcode.
+- Type of service required.
+- Brief description of the garden or project.
+- Optional photograph upload if technically supported.
+
+Service options:
+- Garden design.
+- Garden clearance.
+- Lawn care.
+- Garden maintenance.
+- Pruning and weeding.
+- Other gardening requirements.
+
+Include:
+- Clear required-field indicators.
+- Form validation.
+- Accessible error messages.
+- A genuine success state.
+- Spam protection where supported.
+
+Do not make the form excessively long.
+
+If no working form backend exists, explain what integration needs to be configured rather than displaying a fake successful submission.
+
+### Contact CTA
+
+Primary: **Send a Garden Enquiry**
+
+Secondary: **Call Matt or Simon**
+
+Display both phone numbers clearly.
+
+---
+
+## SECTION 12 — BUSINESS HOURS
+
+Display the existing published opening hours:
+
+Monday–Saturday: 10:00–17:00
+
+Sunday: Closed
+
+Use a simple, refined layout.
+
+Do not automatically label the business as currently open without a reliable real-time status.
+
+---
+
+## SECTION 13 — FOOTER
+
+Create a polished footer containing:
+
+- The Gardening Duo logo.
+- Short business description.
+- Main service links.
+- Projects section link.
+- About the founders link.
+- Contact information.
+- Matt's phone number.
+- Simon's phone number.
+- Business email.
+- Worthing location.
+- Facebook link.
+- Instagram link.
+- Business hours.
+- Copyright information.
+
+All navigation links should scroll to the correct homepage sections.
+
+---
+
+# 5. COPYWRITING AND PROOFREADING — MANDATORY
+
+The existing website contains inconsistent spelling, awkward sentences, grammatical errors and inconsistent capitalisation.
+
+Rewrite the website copy professionally.
+
+Requirements:
+- British English spelling and grammar.
+- Consistent punctuation.
+- Clear sentence structure.
+- Correct horticultural terminology.
+- Short, useful service descriptions.
+- Consistent heading capitalisation.
+- No awkward or repetitive phrases.
+- No spelling mistakes.
+- No exaggerated marketing claims.
+- No generic AI-style copy.
+
+Examples of the intended improvement:
+
+Instead of:
+"We are a Professional Gardening Company"
+
+Use:
+**"Professional Garden Care with a Personal Approach."**
+
+Instead of:
+"We are happy to assist with your gardening needs and requirements to create a high quality level of service"
+
+Use:
+**"From regular garden maintenance to a complete garden refresh, Matt and Simon can help you plan and care for an outdoor space you'll enjoy."**
+
+Do not simply copy and paste the existing website's text. Improve the wording while preserving its factual meaning.
+
+---
+
+# 6. IMAGE OPTIMISATION — MANDATORY PERFORMANCE REQUIREMENT
+
+Images must look beautiful but must never make the website unnecessarily slow.
+
+Use genuine photographs from The Gardening Duo wherever possible.
+
+### Image optimisation rules
+
+1. Use modern formats such as WebP and AVIF where supported.
+2. Compress images without visibly degrading their quality.
+3. Resize images to their actual display dimensions.
+4. Use responsive image delivery through `srcset` and `sizes`, or the framework equivalent.
+5. Lazy-load below-the-fold images.
+6. Do not lazy-load the main above-the-fold hero image.
+7. Prioritise the hero image only when it is the actual largest contentful paint image.
+8. Define image width and height or stable aspect ratios to prevent layout shifts.
+9. Avoid downloading every portfolio image at full resolution on initial page load.
+10. Use optimised thumbnails and load larger images only when visitors open them.
+11. Avoid duplicate image downloads.
+12. Avoid oversized background images.
+13. Use CDN image transformations where available.
+14. Preserve natural colours, fine plant details and photographic quality.
+15. Test loading speed on mobile and slower internet connections.
+
+The website must be image-rich but lightweight.
+
+Do not make the photographs blurry or excessively compressed just to reduce file size.
+
+---
+
+# 7. MOTION AND INTERACTIONS
+
+Use refined, subtle animations.
+
+Include:
+- Smooth anchor scrolling.
+- Subtle section reveals.
+- Gentle image transitions.
+- Elegant portfolio hover effects.
+- Clean mobile navigation animation.
+- Refined button interactions.
+- Smooth lightbox transitions.
+- Small botanical-inspired visual details.
+
+Animations must support the content and not distract visitors.
+
+Avoid:
+- Excessive parallax.
+- Constant floating leaves.
+- Heavy animated backgrounds.
+- Scroll hijacking.
+- Long loading animations.
+- Unnecessary animation libraries.
+
+Respect `prefers-reduced-motion`.
+
+---
+
+# 8. TECHNICAL REQUIREMENTS
+
+Build a complete, production-quality responsive frontend.
+
+Requirements:
+- Responsive desktop, tablet and mobile layouts.
+- Semantic HTML.
+- Accessible colour contrast.
+- Logical heading hierarchy.
+- Keyboard-accessible navigation.
+- Descriptive image alt text.
+- Functional phone links.
+- Functional email links.
+- Working homepage anchor navigation.
+- Functional enquiry form integration.
+- Accessible form validation.
+- Optimised image delivery.
+- Optimised font loading.
+- SEO-friendly page title and meta description.
+- Local business structured data using verified information only.
+- No broken links.
+- No placeholder buttons.
+- No horizontal overflow.
+- No console errors.
+- No unnecessary dependencies.
+
+The finished website must be a working experience, not a static visual mockup.
+
+---
+
+# 9. FINAL QUALITY CONTROL
+
+Before completing the website, verify:
+
+- Does the hero communicate the business's value clearly?
+- Are garden design, clearance, lawn care and maintenance separated into clear pathways?
+- Are the founders' qualifications prominent and correctly attributed?
+- Does the team section make Matt and Simon feel approachable?
+- Does the portfolio showcase genuine completed work?
+- Has all website copy been proofread in British English?
+- Is the reuse and recycling approach communicated accurately?
+- Are both phone numbers and the email address correct?
+- Are the published business hours displayed correctly?
+- Are the actual brand colours preserved?
+- Are unverified colour values clearly identified as proposed?
+- Are all images compressed and responsive?
+- Does the website load quickly on mobile?
+- Are navigation and enquiry actions functional?
+- Has all fabricated business information been removed?
+
+**FINAL DIRECTION:** Build a distinctive, premium gardening website that makes The Gardening Duo feel like two knowledgeable horticultural professionals rather than a generic gardening service. Put their qualifications, personal approach, clear service pathways and genuine garden photography at the centre of the experience. Improve the copy throughout, make enquiries straightforward and ensure every image is optimised for fast loading.

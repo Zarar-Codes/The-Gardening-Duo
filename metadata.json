@@ -1,0 +1,6 @@
+{
+  "name": "The Gardening Duo — Worthing, West Sussex",
+  "description": "Thoughtful garden design, knowledgeable horticultural care, clearance, lawn care and maintenance from Matt Stevens and Simon Goodship in Worthing, West Sussex.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

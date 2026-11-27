@@ -1,0 +1,70 @@
+@import "tailwindcss";
+
+@theme {
+  /* Confirmed brand colours verified from https://www.thegardeningduo.com/ */
+  --color-brand-teal: #22a6a4;
+  --color-brand-navy: #2c344c;
+  --color-brand-steel: #405f83;
+  --color-brand-mist: #e4f0ed;
+  --color-brand-ink: #090a0a;
+
+  /* Proposed supporting shades derived from the confirmed palette for editorial depth & WCAG AA contrast */
+  --color-brand-teal-deep: #147472;
+  --color-brand-navy-deep: #182032;
+  --color-surface-paper: #f7faf9;
+  --color-surface-subtle: #edf5f3;
+  --color-ink-muted: #414e5f;
+  --color-hairline: #cadcd7;
+
+  --font-display: "Fraunces", Georgia, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    color: var(--color-brand-ink);
+    background-color: var(--color-surface-paper);
+    scroll-behavior: smooth;
+    overflow-x: clip;
+  }
+
+  body {
+    overflow-x: clip;
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-display {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  button,
+  a,
+  input,
+  select,
+  textarea {
+    outline-color: var(--color-brand-teal-deep);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
